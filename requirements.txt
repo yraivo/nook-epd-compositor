@@ -1,0 +1,5 @@
+Pillow
+pypng
+numpy
+matplotlib
+pyserial

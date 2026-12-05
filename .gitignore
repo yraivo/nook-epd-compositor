@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+device/out/
+reports/
+*.wbf
+EpdWaveform
+EpdWaveform*
+devconf*
+*.img
+*.bin
