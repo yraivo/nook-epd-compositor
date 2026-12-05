@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "size": [
+    600,
+    800
+  ],
+  "roi_xywh": [
+    60,
+    220,
+    480,
+    480
+  ],
+  "references_xywh": {
+    "white": [
+      80,
+      120,
+      100,
+      60
+    ],
+    "black": [
+      420,
+      120,
+      100,
+      60
+    ]
+  },
+  "state_code": {
+    "bits": 3,
+    "encoding": "binary-msb-first",
+    "error_correction": false
+  },
+  "targets": [
+    {
+      "id": 1,
+      "pattern": "white",
+      "state_bits": "001",
+      "file": "01-white.png",
+      "sha256": "0fb185db71749ec5275df34e19d969c3cfe1872e0e0950c087b26b271db5eb3c"
+    },
+    {
+      "id": 2,
+      "pattern": "black",
+      "state_bits": "010",
+      "file": "02-black.png",
+      "sha256": "90dc9eb7b9c59cdf3ff1593efbddcecd1deea9ecf2a6190157b7a6e04d35c5e3"
+    },
+    {
+      "id": 3,
+      "pattern": "checker",
+      "state_bits": "011",
+      "file": "03-checker.png",
+      "sha256": "777898140d42755178008561038f880b182280914f44df39d8bfca8db0df5365"
+    },
+    {
+      "id": 4,
+      "pattern": "checker-inverse",
+      "state_bits": "100",
+      "file": "04-checker-inverse.png",
+      "sha256": "cd5b564a9b931da219f6ab14884b35eded41ebb5f408b06bfb30ea61b17eca54"
+    },
+    {
+      "id": 5,
+      "pattern": "local-left",
+      "state_bits": "101",
+      "file": "05-local-left.png",
+      "sha256": "863dc301ebc6f80883d18e2d2547b7a6fcb77c1842a7490285fe5d8cae01fcea"
+    },
+    {
+      "id": 6,
+      "pattern": "local-right",
+      "state_bits": "110",
+      "file": "06-local-right.png",
+      "sha256": "2abdb61f890741641e3b204ba30416daa3d5afaa63a0319382429a716faab182"
+    }
+  ]
+}
