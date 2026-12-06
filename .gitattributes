@@ -1,0 +1,5 @@
+device/*.h linguist-language=C
+tools/* linguist-vendored=true
+tools/** linguist-vendored=true
+camera/* linguist-vendored=true
+camera/** linguist-vendored=true

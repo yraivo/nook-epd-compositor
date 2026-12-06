@@ -1,3 +1,4 @@
+# Cross-compile native ARMv7 binaries for NOOK Simple Touch (Android Bionic)
 ARM_CC ?= arm-linux-androideabi-gcc
 ANDROID_SYSROOT ?=
 SYSROOT_FLAG := $(if $(ANDROID_SYSROOT),--sysroot=$(ANDROID_SYSROOT),)
